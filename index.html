@@ -3,31 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Macro Word para rotar y voltear imágenes (VBA) · Gratis</title>
-<meta name="description" content="Macro VBA gratis para Word: recorre las imágenes una a una y rota 90°, 180° o voltea cada una con botones. Un solo módulo, sin instalar nada.">
+<title>Macro Word: ajuste cuadrado a todas las imágenes (VBA)</title>
+<meta name="description" content="Macro VBA gratis para Word: pone todas las imágenes del documento con ajuste de texto Cuadrado de una vez, también las que están en línea. Un solo módulo.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="lhamat123">
-<meta name="keywords" content="macro Word, rotar imágenes Word, voltear imágenes Word, macro VBA Word, rotar imagen 180 Word, flip imagen Word, girar imágenes Word, VBA Word imágenes">
+<meta name="keywords" content="macro Word, ajuste de texto cuadrado Word, cambiar ajuste de texto todas las imágenes, imágenes en línea a flotantes Word, macro VBA Word imágenes, wrap square Word macro, ajustar texto imagen Word">
 <meta name="theme-color" content="#0f0f13">
-<link rel="canonical" href="https://lhamat123.github.io/rotar-imagenes-word/">
+<link rel="canonical" href="https://lhamat123.github.io/convimgcuadradaword/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:site_name" content="Macro Word: rotar y voltear imágenes">
-<meta property="og:title" content="Macro Word para rotar y voltear imágenes (VBA) · Gratis">
-<meta property="og:description" content="Macro VBA gratis para Word: recorre las imágenes una a una y rota 90°, 180° o voltea cada una con botones. Un solo módulo, sin instalar nada.">
-<meta property="og:url" content="https://lhamat123.github.io/rotar-imagenes-word/">
-<meta property="og:image" content="https://lhamat123.github.io/rotar-imagenes-word/og-image.png">
+<meta property="og:site_name" content="Macro Word: ajuste cuadrado a todas las imágenes">
+<meta property="og:title" content="Macro Word: ajuste cuadrado a todas las imágenes (VBA)">
+<meta property="og:description" content="Macro VBA gratis para Word: pone todas las imágenes del documento con ajuste de texto Cuadrado de una vez, también las que están en línea. Un solo módulo.">
+<meta property="og:url" content="https://lhamat123.github.io/convimgcuadradaword/">
+<meta property="og:image" content="https://lhamat123.github.io/convimgcuadradaword/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Ventana de la macro de Word con botones para rotar y voltear imágenes">
+<meta property="og:image:alt" content="Antes y después de aplicar el ajuste de texto Cuadrado a una imagen en Word">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Macro Word para rotar y voltear imágenes (VBA) · Gratis">
-<meta name="twitter:description" content="Macro VBA gratis para Word: recorre las imágenes una a una y rota 90°, 180° o voltea cada una con botones. Un solo módulo, sin instalar nada.">
-<meta name="twitter:image" content="https://lhamat123.github.io/rotar-imagenes-word/og-image.png">
-<meta name="twitter:image:alt" content="Ventana de la macro de Word con botones para rotar y voltear imágenes">
+<meta name="twitter:title" content="Macro Word: ajuste cuadrado a todas las imágenes (VBA)">
+<meta name="twitter:description" content="Macro VBA gratis para Word: pone todas las imágenes del documento con ajuste de texto Cuadrado de una vez, también las que están en línea. Un solo módulo.">
+<meta name="twitter:image" content="https://lhamat123.github.io/convimgcuadradaword/og-image.png">
+<meta name="twitter:image:alt" content="Antes y después de aplicar el ajuste de texto Cuadrado a una imagen en Word">
 
+<link rel="alternate" hreflang="es" href="https://lhamat123.github.io/convimgcuadradaword/">
+<link rel="alternate" hreflang="x-default" href="https://lhamat123.github.io/convimgcuadradaword/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "HowTo",
+ "name": "Cómo instalar y ejecutar una macro de Word que pone ajuste cuadrado a todas las imágenes",
+ "inLanguage": "es",
+ "totalTime": "PT5M",
+ "tool": [
+  {
+   "@type": "HowToTool",
+   "name": "Microsoft Word para Windows"
+  }
+ ],
+ "step": [
+  {
+   "@type": "HowToStep",
+   "name": "Decide dónde vivirá la macro",
+   "text": "Esto determina en qué documentos podrás usarla: En un documento (.docm) Solo funciona con ese documento abierto. Ideal para probar o para un trabajo concreto. En Normal.dotm Funciona en todos tus documentos de Word. Es lo más cómodo para el uso diario.",
+   "url": "https://lhamat123.github.io/convimgcuadradaword/#desde-cero"
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Muestra la pestaña Programador",
+   "text": "Archivo › Opciones › Personalizar cinta . En la columna derecha marca Programador y acepta. Aparecerá una pestaña nueva con el botón Visual Basic .",
+   "url": "https://lhamat123.github.io/convimgcuadradaword/#desde-cero"
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Permite las macros",
+   "text": "Archivo › Opciones › Centro de confianza › Configuración del Centro de confianza › Configuración de macros . Elige Deshabilitar todas las macros con notificación (así Word te pregunta antes de ejecutarlas).",
+   "url": "https://lhamat123.github.io/convimgcuadradaword/#desde-cero"
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Abre el editor de VBA",
+   "text": "Pulsa Alt + F11 , o Programador › Visual Basic . Si no ves el panel de la izquierda (Proyecto), ábrelo con Ctrl + R .",
+   "url": "https://lhamat123.github.io/convimgcuadradaword/#desde-cero"
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Selecciona el proyecto de destino",
+   "text": "En el panel Proyecto, haz clic en Normal (para todos tus documentos) o en Project (NombreDelDocumento) (solo para ese documento).",
+   "url": "https://lhamat123.github.io/convimgcuadradaword/#desde-cero"
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Crea el módulo y pega el código",
+   "text": "Insertar › Módulo . Se abre una hoja en blanco llamada Módulo1 . Pega ahí todo el código (botón Copiar código de más abajo). Alternativa: descarga el .bas y usa Archivo › Importar archivo… en el editor. Hace lo mismo sin copiar y pegar. Si ya tienes otras macros, no hace falta tocar nada: pégala en un módulo nuevo y cada una sigue siendo independiente.",
+   "url": "https://lhamat123.github.io/convimgcuadradaword/#desde-cero"
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Guarda",
+   "text": "Si la pusiste en un documento: guárdalo como Documento de Word habilitado para macros (*.docm) . En un .docx normal la macro se pierde.",
+   "url": "https://lhamat123.github.io/convimgcuadradaword/#desde-cero"
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Ejecútala",
+   "text": "Vuelve a Word, abre el documento con las imágenes y pulsa Alt + F8 . Elige AjustarImagenesACuadrado y pulsa Ejecutar . Al terminar verás un resumen con las imágenes cambiadas.",
+   "url": "https://lhamat123.github.io/convimgcuadradaword/#desde-cero"
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Revisa y acelera tu flujo",
+   "text": "Echa un vistazo al documento: si algo no te gusta, Ctrl + Z lo deshace todo de una vez. Para lanzarla más rápido, añádela a la barra de acceso rápido ( Archivo › Opciones › Barra de herramientas de acceso rápido › Macros ) o asígnale un atajo ( Personalizar cinta › Métodos abreviados de teclado: Personalizar , categoría Macros ).",
+   "url": "https://lhamat123.github.io/convimgcuadradaword/#desde-cero"
+  }
+ ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script type="application/ld+json">
@@ -36,36 +109,36 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://lhamat123.github.io/rotar-imagenes-word/#website",
-      "url": "https://lhamat123.github.io/rotar-imagenes-word/",
-      "name": "Macro Word: rotar y voltear imágenes",
+      "@id": "https://lhamat123.github.io/convimgcuadradaword/#website",
+      "url": "https://lhamat123.github.io/convimgcuadradaword/",
+      "name": "Macro Word: ajuste cuadrado a todas las imágenes",
       "inLanguage": "es"
     },
     {
       "@type": "WebPage",
-      "@id": "https://lhamat123.github.io/rotar-imagenes-word/#webpage",
-      "url": "https://lhamat123.github.io/rotar-imagenes-word/",
-      "name": "Macro Word para rotar y voltear imágenes (VBA) · Gratis",
-      "description": "Macro VBA gratis para Word: recorre las imágenes una a una y rota 90°, 180° o voltea cada una con botones. Un solo módulo, sin instalar nada.",
+      "@id": "https://lhamat123.github.io/convimgcuadradaword/#webpage",
+      "url": "https://lhamat123.github.io/convimgcuadradaword/",
+      "name": "Macro Word: ajuste cuadrado a todas las imágenes (VBA)",
+      "description": "Macro VBA gratis para Word: pone todas las imágenes del documento con ajuste de texto Cuadrado de una vez, también las que están en línea. Un solo módulo.",
       "inLanguage": "es",
       "isPartOf": {
-        "@id": "https://lhamat123.github.io/rotar-imagenes-word/#website"
+        "@id": "https://lhamat123.github.io/convimgcuadradaword/#website"
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://lhamat123.github.io/rotar-imagenes-word/og-image.png"
+        "url": "https://lhamat123.github.io/convimgcuadradaword/og-image.png"
       }
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://lhamat123.github.io/rotar-imagenes-word/#macro",
-      "name": "RotarEInvertirImagenes",
-      "description": "Macro VBA gratis para Word: recorre las imágenes una a una y rota 90°, 180° o voltea cada una con botones. Un solo módulo, sin instalar nada.",
+      "@id": "https://lhamat123.github.io/convimgcuadradaword/#macro",
+      "name": "AjustarImagenesACuadrado",
+      "description": "Macro VBA gratis para Word: pone todas las imágenes del documento con ajuste de texto Cuadrado de una vez, también las que están en línea. Un solo módulo.",
       "programmingLanguage": "VBA",
       "runtimePlatform": "Microsoft Word (Windows)",
-      "codeRepository": "https://github.com/lhamat123/rotar-imagenes-word",
+      "codeRepository": "https://github.com/lhamat123/convimgcuadradaword",
       "license": "https://opensource.org/licenses/MIT",
-      "url": "https://lhamat123.github.io/rotar-imagenes-word/",
+      "url": "https://lhamat123.github.io/convimgcuadradaword/",
       "inLanguage": "es",
       "isAccessibleForFree": true,
       "author": {
@@ -76,38 +149,38 @@
     },
     {
       "@type": "FAQPage",
-      "@id": "https://lhamat123.github.io/rotar-imagenes-word/#faq",
+      "@id": "https://lhamat123.github.io/convimgcuadradaword/#faq",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "¿Cómo rotar una imagen 180° en Word con una macro?",
+          "name": "¿Cómo poner todas las imágenes de Word con ajuste de texto cuadrado a la vez?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pega el módulo RotarEInvertirImagenes en el editor de VBA (Alt+F11), ejecútalo con Alt+F8 o con Ctrl+Mayús+Y y pulsa el botón «Rotar 180°» sobre la imagen que aparece seleccionada. También puedes rotar 90° a la izquierda o a la derecha."
+            "text": "Pega el módulo AjustarImagenesACuadrado en el editor de VBA (Alt+F11), ejecútalo con Alt+F8 y la macro aplica Ajustar texto > Cuadrado a todas las imágenes del documento sin ir una por una."
           }
         },
         {
           "@type": "Question",
-          "name": "¿Cómo voltear una imagen en Word (flip horizontal o vertical)?",
+          "name": "¿Por qué una imagen en línea no admite el ajuste de texto?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La macro incluye los botones «Flip horizontal» y «Flip vertical». Se pueden combinar con las rotaciones y repetir las veces que quieras sobre la misma imagen antes de pasar a la siguiente."
+            "text": "Una imagen en línea se comporta como un carácter más del párrafo, por eso Word no deja ajustarle el texto. Para que el texto la rodee tiene que ser flotante. La macro convierte las imágenes en línea en flotantes y después les aplica el ajuste cuadrado."
           }
         },
         {
           "@type": "Question",
-          "name": "¿Puedo corregir todas las imágenes de un documento largo?",
+          "name": "¿Se pueden deshacer los cambios?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. La macro recorre las imágenes del texto principal en el orden en que aparecen, muestra «Imagen X de N» y permite avanzar o retroceder con los botones Siguiente y Anterior. Empieza en la imagen seleccionada o en la primera que haya después del cursor."
+            "text": "Sí. Toda la operación se guarda como un único paso de deshacer, así que un solo Ctrl+Z devuelve el documento a como estaba, siempre que no lo hayas cerrado antes."
           }
         },
         {
           "@type": "Question",
-          "name": "¿Funciona con imágenes en línea y flotantes?",
+          "name": "¿Cambia también cuadros de texto y otras formas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí, con ambas. Las imágenes en línea solo se convierten en flotantes si les aplicas una rotación o un volteo; si solo pasas por ellas, quedan intactas."
+            "text": "Por defecto solo toca imágenes. Si cambias la constante INCLUIR_FORMAS a True, aplica también el ajuste cuadrado a cuadros de texto y otras formas del texto principal."
           }
         },
         {
@@ -115,7 +188,7 @@
           "name": "¿Es gratis y hay que instalar algo?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Es gratuita y de código abierto (licencia MIT). No hay que instalar programas: se pega un único módulo VBA en Word y se activa el permiso «Confiar en el acceso al modelo de objetos de proyectos de VBA» del Centro de confianza."
+            "text": "Es gratuita y de código abierto (licencia MIT). No hay que instalar programas: se pega un único módulo VBA en Word. Esta macro no necesita permisos extra sobre el proyecto VBA."
           }
         },
         {
@@ -123,7 +196,7 @@
           "name": "¿Funciona en Word para Mac o en Word online?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Está pensada para Word de escritorio en Windows. En Mac el acceso al proyecto VBA por código puede comportarse distinto, y Word online no ejecuta macros."
+            "text": "Está pensada para Word de escritorio en Windows. En Mac puede comportarse distinto y Word online no ejecuta macros."
           }
         }
       ]
@@ -209,33 +282,6 @@ h1 em {
 .demo-dot { width: 11px; height: 11px; border-radius: 50%; }
 .dot-r { background: #ff5f57; } .dot-y { background: #febc2e; } .dot-g { background: #28c840; }
 .demo-title { font-family: 'Space Grotesk', sans-serif; font-size: .78rem; color: var(--fg3); margin-left: 4px; }
-.demo-body { padding: 20px; display: grid; grid-template-columns: 1fr 250px; gap: 20px; align-items: center; }
-.page-sim { background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 18px; min-height: 230px; display: flex; flex-direction: column; gap: 10px; }
-.line { height: 8px; border-radius: 4px; background: var(--border); }
-.line.s { width: 60%; } .line.m { width: 85%; }
-.pic-holder { display: flex; align-items: center; justify-content: center; flex: 1; min-height: 110px; }
-.pic {
-  width: 120px; height: 84px; border-radius: 8px; position: relative;
-  background: linear-gradient(135deg, var(--accent), var(--accent2));
-  outline: 2px dashed color-mix(in srgb, var(--ok) 70%, transparent); outline-offset: 5px;
-  animation: spinPic 6s ease-in-out infinite;
-}
-.pic::after { content: "F"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 700 2.6rem 'Space Grotesk', sans-serif; color: rgba(255,255,255,.9); }
-@keyframes spinPic {
-  0%, 18%  { transform: rotate(0) scaleX(1); }
-  25%, 43% { transform: rotate(90deg) scaleX(1); }
-  50%, 68% { transform: rotate(90deg) scaleX(-1); }
-  75%, 93% { transform: rotate(180deg) scaleX(-1); }
-  100%     { transform: rotate(0) scaleX(1); }
-}
-@media (prefers-reduced-motion: reduce) { .pic { animation: none; } }
-.dlg { background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
-.dlg-title { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: .85rem; margin-bottom: 10px; color: var(--accent2); font-variant-numeric: tabular-nums; }
-.dlg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
-.dlg-btn { font-family: 'Inter', sans-serif; font-size: .74rem; text-align: center; padding: 7px 4px; border-radius: 6px; background: var(--bg3); border: 1px solid var(--border); color: var(--fg2); }
-.dlg-btn.wide { grid-column: 1 / -1; }
-.dlg-btn.off { opacity: .45; }
-@media (max-width: 640px) { .demo-body { grid-template-columns: 1fr; } }
 
 /* ── Secciones ──────────────────────────────────────────────────── */
 .section { max-width: 900px; margin: 0 auto; padding: 5rem 0; }
@@ -343,6 +389,19 @@ details.fix .fix-body ul, details.fix .fix-body ol { margin: 6px 0 0 1.1rem; }
 footer { border-top: 1px solid var(--border); padding: 1.5rem 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; font-size: .82rem; color: var(--fg3); max-width: 900px; margin: 0 auto; }
 footer a { color: var(--fg3); text-decoration: none; }
 footer a:hover { color: var(--accent2); }
+
+/* ── Demo antes / después ─────────────────────────────────────────── */
+.ba { padding: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.ba-pane { background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px 16px; min-height: 210px; }
+.ba-label { display: flex; justify-content: space-between; gap: 8px; font-family: 'Space Grotesk', sans-serif; font-size: .7rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--fg3); margin-bottom: 10px; }
+.ba-label b { font-weight: 600; color: var(--fg2); }
+.ba-label b.ok { color: var(--ok); }
+.ba-text { font-size: .76rem; line-height: 1.55; color: var(--fg2); }
+.ba-pic { display: block; border-radius: 7px; background: linear-gradient(135deg, var(--accent), var(--accent2)); outline: 2px dashed color-mix(in srgb, var(--ok) 70%, transparent); outline-offset: 3px; }
+.ba-pic.inline { width: 84px; height: 60px; margin: 12px 0; }
+.ba-pic.float { float: left; width: 64px; height: 48px; margin: 3px 12px 6px 4px; }
+@media (max-width: 640px) { .ba { grid-template-columns: 1fr; } }
+.note a { color: var(--accent2); }
 </style>
 </head>
 <body>
@@ -351,13 +410,13 @@ footer a:hover { color: var(--accent2); }
 <!-- ── HERO ─────────────────────────────────────────────────── -->
 <section class="hero">
   <div class="hero-badge"><span></span> Macro VBA · Word para Windows</div>
-  <h1>Rota y voltea imágenes en Word<br><em>una a una, con botones</em></h1>
+  <h1>Pon todas las imágenes de Word<br><em>en ajuste cuadrado, de una vez</em></h1>
   <p class="hero-sub">
-    Recorre todas las imágenes de tu documento, rota 90°, 180° o voltea cada una
-    y avanza o retrocede a tu ritmo. Un solo módulo, sin instalar nada.
+    Cambia el ajuste de texto de todas las imágenes del documento a Cuadrado con un solo clic,
+    también las que están en línea. Un solo módulo, sin instalar nada.
   </p>
   <div class="btn-row">
-    <a class="btn btn-primary" id="hero-download" href="RotarEInvertirImagenes.bas" download>⬇ Descargar .bas</a>
+    <a class="btn btn-primary" id="hero-download" href="AjustarImagenesACuadrado.bas" download>⬇ Descargar .bas</a>
     <a href="#desde-cero" class="btn btn-ghost">Guía desde cero</a>
     <a href="#codigo" class="btn btn-ghost">Ver el código</a>
   </div>
@@ -368,20 +427,16 @@ footer a:hover { color: var(--accent2); }
         <div class="demo-dot dot-r"></div><div class="demo-dot dot-y"></div><div class="demo-dot dot-g"></div>
         <span class="demo-title">Documento.docx — Word</span>
       </div>
-      <div class="demo-body">
-        <div class="page-sim" aria-hidden="true">
-          <div class="line m"></div><div class="line"></div><div class="line s"></div>
-          <div class="pic-holder"><div class="pic"></div></div>
-          <div class="line"></div><div class="line m"></div>
+      <div class="ba" aria-hidden="true">
+        <div class="ba-pane">
+          <div class="ba-label"><span>Antes</span><b>En línea con el texto</b></div>
+          <p class="ba-text">Texto del documento antes de la imagen. La figura ocupa una línea entera.</p>
+          <span class="ba-pic inline"></span>
+          <p class="ba-text">Texto del documento después de la imagen, con mucho espacio en blanco a los lados.</p>
         </div>
-        <div class="dlg" aria-hidden="true">
-          <div class="dlg-title">Imagen 3 de 12</div>
-          <div class="dlg-grid">
-            <div class="dlg-btn">&lt; Anterior</div><div class="dlg-btn">Siguiente &gt;</div>
-            <div class="dlg-btn">Rotar 90° izq</div><div class="dlg-btn">Rotar 90° der</div>
-            <div class="dlg-btn wide">Rotar 180°</div>
-            <div class="dlg-btn">Flip horizontal</div><div class="dlg-btn">Flip vertical</div>
-          </div>
+        <div class="ba-pane">
+          <div class="ba-label"><span>Después</span><b class="ok">Cuadrado ✓</b></div>
+          <p class="ba-text"><span class="ba-pic float"></span>Texto del documento que fluye alrededor de la imagen. Con el ajuste cuadrado, el texto rodea la figura por los lados, el documento ocupa menos espacio y se lee mejor. Texto del documento que fluye alrededor de la imagen.</p>
         </div>
       </div>
     </div>
@@ -391,15 +446,15 @@ footer a:hover { color: var(--accent2); }
 <!-- ── FEATURES ─────────────────────────────────────────────── -->
 <hr class="divider">
 <section class="section">
-  <h2>Qué hace la macro para rotar y voltear imágenes</h2>
-  <p class="section-sub">Pensada para corregir imágenes giradas en documentos largos sin perder tiempo.</p>
+  <h2>Qué hace la macro de ajuste cuadrado</h2>
+  <p class="section-sub">Pensada para documentos con muchas imágenes, donde cambiarlas una a una es una pérdida de tiempo.</p>
   <div class="features-grid">
-    <div class="feat-card"><span class="feat-icon">🎛️</span><div class="feat-title">Ventana de botones</div><div class="feat-desc">Rotar 90° izquierda, 90° derecha, 180°, flip horizontal y flip vertical. Combínalos y repítelos las veces que quieras.</div></div>
-    <div class="feat-card"><span class="feat-icon">🔢</span><div class="feat-title">Contador «Imagen X de N»</div><div class="feat-desc">Siempre sabes cuántas hay y por cuál vas. El documento se desplaza hasta cada imagen.</div></div>
-    <div class="feat-card"><span class="feat-icon">↔️</span><div class="feat-title">Adelante y atrás</div><div class="feat-desc">Navega con Anterior y Siguiente y vuelve a corregir una imagen anterior cuando quieras.</div></div>
-    <div class="feat-card"><span class="feat-icon">📍</span><div class="feat-title">Empieza donde estás</div><div class="feat-desc">Arranca en la imagen seleccionada o en la primera que haya desde el cursor hacia abajo.</div></div>
-    <div class="feat-card"><span class="feat-icon">⌨️</span><div class="feat-title">Atajo Ctrl + Mayús + Y</div><div class="feat-desc">La macro se asigna el atajo sola la primera vez que se ejecuta. Una sola macro visible en Alt+F8.</div></div>
-    <div class="feat-card"><span class="feat-icon">🛡️</span><div class="feat-title">No se rompe</div><div class="feat-desc">Espera a que el documento termine de cargar, detecta protección y Vista protegida, y limpia todo si hay un error.</div></div>
+    <div class="feat-card"><span class="feat-icon">🔲</span><div class="feat-title">Cuadrado en todas</div><div class="feat-desc">Aplica Ajustar texto › Cuadrado a cada imagen del documento sin ir una por una.</div></div>
+    <div class="feat-card"><span class="feat-icon">🔁</span><div class="feat-title">Convierte las imágenes en línea</div><div class="feat-desc">Una imagen en línea no admite ajuste de texto. La macro la pasa a flotante y después le aplica el ajuste.</div></div>
+    <div class="feat-card"><span class="feat-icon">↩️</span><div class="feat-title">Un solo Ctrl + Z</div><div class="feat-desc">Todo el cambio se guarda como un único paso: si no te gusta, lo deshaces entero de una vez.</div></div>
+    <div class="feat-card"><span class="feat-icon">🛡️</span><div class="feat-title">No se queda a medias</div><div class="feat-desc">Si una imagen no admite el cambio, la salta y la cuenta; el resto sigue. Avisa si el documento está protegido.</div></div>
+    <div class="feat-card"><span class="feat-icon">📊</span><div class="feat-title">Resumen al terminar</div><div class="feat-desc">Te dice cuántas imágenes se cambiaron, cuántas estaban en línea y cuántas no se pudieron modificar.</div></div>
+    <div class="feat-card"><span class="feat-icon">🎚️</span><div class="feat-title">Configurable</div><div class="feat-desc">Dos constantes al inicio: incluir cuadros de texto y otras formas, o dejar intactas las imágenes en línea.</div></div>
   </div>
 </section>
 
@@ -407,12 +462,12 @@ footer a:hover { color: var(--accent2); }
 <hr class="divider">
 <section class="section">
   <h2>Cómo funciona</h2>
-  <p class="section-sub">Tres pasos desde cero hasta el documento corregido.</p>
+  <p class="section-sub">Tres pasos desde cero hasta todas las imágenes ajustadas.</p>
   <div class="steps-wrap">
     <div class="steps">
-      <div class="step"><div class="step-num">01</div><div class="step-title">Pega el módulo</div><div class="step-desc"><kbd>Alt</kbd>+<kbd>F11</kbd> › Insertar › Módulo y pega el código. Activa «Confiar en el acceso al modelo de objetos de proyectos de VBA».</div></div>
-      <div class="step"><div class="step-num">02</div><div class="step-title">Ejecútala</div><div class="step-desc">Con <kbd>Alt</kbd>+<kbd>F8</kbd> o con <kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>Y</kbd>. Opcional: selecciona antes la imagen de inicio.</div></div>
-      <div class="step"><div class="step-num">03</div><div class="step-title">Corrige y avanza</div><div class="step-desc">Usa los botones y pulsa Siguiente. Cierra con la X cuando quieras: lo ya aplicado se queda.</div></div>
+      <div class="step"><div class="step-num">01</div><div class="step-title">Pega el módulo</div><div class="step-desc"><kbd>Alt</kbd>+<kbd>F11</kbd> › Insertar › Módulo y pega el código. No necesita permisos extra de VBA.</div></div>
+      <div class="step"><div class="step-num">02</div><div class="step-title">Ejecútala</div><div class="step-desc">Con <kbd>Alt</kbd>+<kbd>F8</kbd>, elige <code>AjustarImagenesACuadrado</code> y pulsa Ejecutar.</div></div>
+      <div class="step"><div class="step-num">03</div><div class="step-title">Revisa el resultado</div><div class="step-desc">Verás un resumen. Si no te gusta, <kbd>Ctrl</kbd>+<kbd>Z</kbd> lo deshace todo de una vez.</div></div>
     </div>
   </div>
 </section>
@@ -423,13 +478,13 @@ footer a:hover { color: var(--accent2); }
   <h2>Archivos del repositorio</h2>
   <p class="section-sub">Todo lo necesario para publicarla y usarla.</p>
   <div class="files-grid">
-    <div class="file-card"><span class="file-icon">🧩</span><div><div class="file-name"><a href="RotarEInvertirImagenes.bas" download style="color:inherit;text-decoration:none">RotarEInvertirImagenes.bas</a></div><div class="file-desc">Módulo VBA completo</div></div></div>
+    <div class="file-card"><span class="file-icon">🧩</span><div><div class="file-name"><a href="AjustarImagenesACuadrado.bas" download style="color:inherit;text-decoration:none">AjustarImagenesACuadrado.bas</a></div><div class="file-desc">Módulo VBA completo</div></div></div>
     <div class="file-card"><span class="file-icon">📄</span><div><div class="file-name">README.md</div><div class="file-desc">Instrucciones y limitaciones</div></div></div>
     <div class="file-card"><span class="file-icon">🌐</span><div><div class="file-name">index.html</div><div class="file-desc">Esta página (GitHub Pages)</div></div></div>
   </div>
 </section>
 
-<!-- ── CÓDIGO ────────────────────────────────────────────────── -->
+<!-- ── GUÍA DESDE CERO ───────────────────────────────────────── -->
 <hr class="divider">
 <section class="section" id="desde-cero">
   <h2>Cómo instalar la macro en Word desde cero</h2>
@@ -449,11 +504,11 @@ footer a:hover { color: var(--accent2); }
       <p><span class="path">Archivo › Opciones › Personalizar cinta</span>. En la columna derecha marca <strong>Programador</strong> y acepta. Aparecerá una pestaña nueva con el botón <em>Visual Basic</em>.</p>
     </li>
     <li>
-      <h3>Permite las macros y el acceso al proyecto VBA</h3>
+      <h3>Permite las macros</h3>
       <p><span class="path">Archivo › Opciones › Centro de confianza › Configuración del Centro de confianza › Configuración de macros</span>.</p>
       <ul>
         <li>Elige <strong>Deshabilitar todas las macros con notificación</strong> (así Word te pregunta antes de ejecutarlas).</li>
-        <li>Marca <strong>Confiar en el acceso al modelo de objetos de proyectos de VBA</strong>. Es imprescindible: la ventana de botones se crea por código y sin este permiso no aparece.</li>
+        <li>Esta macro <strong>no necesita</strong> el permiso «Confiar en el acceso al modelo de objetos de proyectos de VBA».</li>
       </ul>
     </li>
     <li>
@@ -468,7 +523,7 @@ footer a:hover { color: var(--accent2); }
       <h3>Crea el módulo y pega el código</h3>
       <p><span class="path">Insertar › Módulo</span>. Se abre una hoja en blanco llamada <em>Módulo1</em>. Pega ahí todo el código (botón <em>Copiar código</em> de más abajo).</p>
       <p style="margin-top:6px">Alternativa: descarga el <code>.bas</code> y usa <span class="path">Archivo › Importar archivo…</span> en el editor. Hace lo mismo sin copiar y pegar.</p>
-      <p style="margin-top:6px"><strong>Importante:</strong> si ya tenías versiones anteriores, quita primero esos módulos (clic derecho sobre el módulo › <em>Quitar Módulo</em> › <em>No</em> a exportar). Así en Alt+F8 solo aparece <code>RotarEInvertirImagenes</code>.</p>
+      <p style="margin-top:6px">Si ya tienes otras macros, no hace falta tocar nada: pégala en un módulo nuevo y cada una sigue siendo independiente.</p>
     </li>
     <li>
       <h3>Guarda</h3>
@@ -478,21 +533,17 @@ footer a:hover { color: var(--accent2); }
       </ul>
     </li>
     <li>
-      <h3>Ejecútala la primera vez</h3>
-      <p>Vuelve a Word y pulsa <kbd>Alt</kbd>+<kbd>F8</kbd>, elige <strong>RotarEInvertirImagenes</strong> y pulsa <em>Ejecutar</em>. En ese momento la macro se asigna sola el atajo <kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>Y</kbd>.</p>
+      <h3>Ejecútala</h3>
+      <p>Vuelve a Word, abre el documento con las imágenes y pulsa <kbd>Alt</kbd>+<kbd>F8</kbd>. Elige <strong>AjustarImagenesACuadrado</strong> y pulsa <em>Ejecutar</em>. Al terminar verás un resumen con las imágenes cambiadas.</p>
     </li>
     <li>
-      <h3>Úsala a diario</h3>
-      <p>Abre el documento, espera a que cargue y pulsa <kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>Y</kbd>. Si tienes una imagen seleccionada, empieza por ella. Rota o voltea con los botones, pasa a la siguiente con <em>Siguiente</em> y cierra con la <strong>X</strong> cuando termines.</p>
+      <h3>Revisa y acelera tu flujo</h3>
+      <p>Echa un vistazo al documento: si algo no te gusta, <kbd>Ctrl</kbd>+<kbd>Z</kbd> lo deshace todo de una vez. Para lanzarla más rápido, añádela a la barra de acceso rápido (<span class="path">Archivo › Opciones › Barra de herramientas de acceso rápido › Macros</span>) o asígnale un atajo (<span class="path">Personalizar cinta › Métodos abreviados de teclado: Personalizar</span>, categoría <em>Macros</em>).</p>
     </li>
   </ol>
 
   <div class="trouble">
     <h3>Si algo no funciona</h3>
-
-    <details class="fix"><summary>Sale «No se pudo crear la ventana»</summary>
-      <div class="fix-body">Falta el permiso del paso 3. Marca <em>Confiar en el acceso al modelo de objetos de proyectos de VBA</em>, cierra y abre Word y vuelve a ejecutar la macro.</div>
-    </details>
 
     <details class="fix"><summary>Word dice que las macros están deshabilitadas, o no pasa nada al ejecutarla</summary>
       <div class="fix-body">
@@ -504,111 +555,101 @@ footer a:hover { color: var(--accent2); }
       </div>
     </details>
 
-    <details class="fix"><summary>En Alt+F8 salen varias macros y debería salir una</summary>
-      <div class="fix-body">
-        <ol>
-          <li>Abre el editor (<kbd>Alt</kbd>+<kbd>F11</kbd>) y mira cuántos módulos hay en la carpeta <em>Módulos</em>.</li>
-          <li>Quita los antiguos (clic derecho › <em>Quitar Módulo</em> › <em>No</em> a exportar). Deja solo el del código nuevo.</li>
-          <li>Busca con <kbd>Ctrl</kbd>+<kbd>F</kbd> el texto <code>Sub </code> en el proyecto actual. Solo <code>RotarEInvertirImagenes</code> debe estar sin <code>Private</code>.</li>
-          <li>En Alt+F8, abajo, cambia <em>Macros en:</em> a tu documento para no ver las de otras plantillas. Comprueba también que no esté duplicada en Normal y en el documento.</li>
-        </ol>
-      </div>
+    <details class="fix"><summary>Dice que el documento está protegido</summary>
+      <div class="fix-body">Quita la protección en <em>Revisar › Restringir edición › Suspender protección</em> y vuelve a ejecutar la macro.</div>
     </details>
 
-    <details class="fix"><summary>Ctrl + Mayús + Y no hace nada</summary>
-      <div class="fix-body">
-        <ul>
-          <li>Ejecútala una vez desde Alt+F8: así se asigna el atajo.</li>
-          <li>Si la macro está en un .docm, el atajo solo funciona con ese documento abierto. En Normal funciona siempre.</li>
-          <li>Para usar otra combinación, cambia <code>wdKeyY</code> por otra letra dentro de <code>AsegurarAtajo</code>.</li>
-          <li>Hacerlo a mano: <em>Archivo › Opciones › Personalizar cinta › Métodos abreviados de teclado: Personalizar</em>, categoría <em>Macros</em>.</li>
-        </ul>
-      </div>
+    <details class="fix"><summary>Algunas imágenes no se han cambiado</summary>
+      <div class="fix-body">El resumen final indica cuántas no se pudieron cambiar. Suelen ser objetos que no son imágenes normales o que Word no deja convertir. Cámbialas a mano: selecciona la imagen y elige <em>Formato › Ajustar texto › Cuadrado</em>.</div>
     </details>
 
-    <details class="fix"><summary>Dice que el documento tarda demasiado en cargarse</summary>
-      <div class="fix-body">La macro espera hasta 60 segundos a que el documento termine de cargar, paginar y guardar. Si el documento es muy pesado, espera a que Word deje de moverse y vuelve a lanzarla.</div>
+    <details class="fix"><summary>Las imágenes se han movido de sitio al convertirlas</summary>
+      <div class="fix-body">Al pasar de en línea a flotante, Word ancla la imagen al párrafo y puede desplazarse. Pulsa <kbd>Ctrl</kbd>+<kbd>Z</kbd> para deshacer todo, o recoloca las imágenes a mano. Si prefieres no convertir las imágenes en línea, cambia <code>CONVERTIR_EN_LINEA</code> a <code>False</code> al inicio de la macro.</div>
     </details>
 
-    <details class="fix"><summary>La ventana quedó abierta o la macro se cortó a medias</summary>
-      <div class="fix-body">Cierra la ventana con la <strong>X</strong>. La macro libera sola el bloqueo en la siguiente ejecución y borra el formulario temporal <code>frmTmpImg</code>. Si quieres quitarlo a mano, está en la carpeta <em>Formularios</em> del editor.</div>
+    <details class="fix"><summary>El texto queda muy estrecho junto a una imagen</summary>
+      <div class="fix-body">Con el ajuste cuadrado el texto rodea la imagen. Si la imagen es muy grande o está pegada al borde, el texto puede quedar en una columna estrecha. Reduce el tamaño de la imagen o muévela hacia el centro.</div>
     </details>
 
-    <details class="fix"><summary>No encuentra ninguna imagen</summary>
-      <div class="fix-body">Solo recorre las imágenes del texto principal, no las de encabezados, pies de página ni notas. Las que estén dentro de otros objetos pueden no contarse.</div>
+    <details class="fix"><summary>No cambia las imágenes de encabezados y pies de página</summary>
+      <div class="fix-body">Solo recorre las imágenes del texto principal. Las de encabezados, pies y notas se cambian a mano.</div>
     </details>
 
     <details class="fix"><summary>Quiero desinstalarla</summary>
-      <div class="fix-body">En el editor, clic derecho sobre el módulo › <em>Quitar Módulo</em>. Para quitar el atajo: <em>Archivo › Opciones › Personalizar cinta › Métodos abreviados de teclado: Personalizar</em>, elige la combinación y pulsa <em>Quitar</em>.</div>
+      <div class="fix-body">En el editor, clic derecho sobre el módulo › <em>Quitar Módulo</em>. Si le asignaste un atajo o un botón, quítalo en <em>Archivo › Opciones › Personalizar cinta</em> o en la barra de acceso rápido.</div>
     </details>
 
     <details class="fix"><summary>¿Funciona en Word para Mac o en Word online?</summary>
-      <div class="fix-body">Está pensada para Word de escritorio en Windows. En Mac el acceso al proyecto VBA por código puede comportarse distinto, y Word online no ejecuta macros.</div>
+      <div class="fix-body">Está pensada para Word de escritorio en Windows. En Mac puede comportarse distinto y Word online no ejecuta macros.</div>
     </details>
   </div>
 </section>
 
+<!-- ── CÓDIGO ────────────────────────────────────────────────── -->
 <hr class="divider">
 <section class="section" id="codigo">
   <h2>Código VBA completo de la macro</h2>
-  <p class="section-sub">Un solo módulo. Solo <code>RotarEInvertirImagenes</code> aparece en Alt+F8; el resto es privado.</p>
+  <p class="section-sub">Un solo módulo con una sola macro: <code>AjustarImagenesACuadrado</code>.</p>
   <div class="code-box">
     <div class="code-bar">
-      <span class="name">RotarEInvertirImagenes.bas</span>
+      <span class="name">AjustarImagenesACuadrado.bas</span>
       <span class="status" id="status" role="status"></span>
       <button class="btn-sm primary" id="btn-copy" type="button">Copiar código</button>
-      <a class="btn-sm" id="btn-download" href="RotarEInvertirImagenes.bas" download style="text-decoration:none">Descargar .bas</a>
+      <a class="btn-sm" id="btn-download" href="AjustarImagenesACuadrado.bas" download style="text-decoration:none">Descargar .bas</a>
     </div>
     <pre class="code"><code id="code"></code></pre>
   </div>
   <div class="note">
-    <strong>Requisito:</strong> en Word, <em>Archivo › Opciones › Centro de confianza › Configuración del Centro de confianza › Configuración de macros</em>, marca «Confiar en el acceso al modelo de objetos de proyectos de VBA». Es necesario porque la ventana de botones se crea por código.
+    <strong>Opciones:</strong> al inicio de la macro hay dos constantes. <code>INCLUIR_FORMAS = True</code> aplica el ajuste también a cuadros de texto y otras formas. <code>CONVERTIR_EN_LINEA = False</code> deja intactas las imágenes en línea.
   </div>
   <div class="note">
-    <strong>Límites:</strong> solo recorre las imágenes del texto principal (no encabezados ni pies). Al rotar o voltear una imagen en línea, esta pasa a ser flotante. Para recorrer solo imágenes y no cuadros de texto, cambia <code>SOLO_IMAGENES</code> a <code>True</code>.
+    <strong>Límites:</strong> solo recorre el texto principal (no encabezados, pies ni notas). Al convertir una imagen en línea a flotante, puede desplazarse un poco; un <kbd>Ctrl</kbd>+<kbd>Z</kbd> lo revierte todo.
+  </div>
+  <div class="note">
+    <strong>Relacionada:</strong> ¿también tienes imágenes giradas o al revés? Usa la <a href="https://lhamat123.github.io/rotar-imagenes-word/" target="_blank" rel="noopener">macro para rotar y voltear imágenes</a>, que las recorre una a una con botones.
+  </div>
+</section>
+
+<!-- ── FAQ ───────────────────────────────────────────────────── -->
+<hr class="divider">
+<section class="section" id="faq">
+  <h2>Preguntas frecuentes</h2>
+  <p class="section-sub">Lo que más se pregunta sobre cambiar el ajuste de texto de las imágenes en Word con una macro.</p>
+  <div class="trouble" style="margin-top:0">
+    <details class="fix"><summary>¿Cómo poner todas las imágenes de Word con ajuste de texto cuadrado a la vez?</summary>
+      <div class="fix-body">Pega el módulo AjustarImagenesACuadrado en el editor de VBA (Alt+F11), ejecútalo con Alt+F8 y la macro aplica Ajustar texto &gt; Cuadrado a todas las imágenes del documento sin ir una por una.</div>
+    </details>
+    <details class="fix"><summary>¿Por qué una imagen en línea no admite el ajuste de texto?</summary>
+      <div class="fix-body">Una imagen en línea se comporta como un carácter más del párrafo, por eso Word no deja ajustarle el texto. Para que el texto la rodee tiene que ser flotante. La macro convierte las imágenes en línea en flotantes y después les aplica el ajuste cuadrado.</div>
+    </details>
+    <details class="fix"><summary>¿Se pueden deshacer los cambios?</summary>
+      <div class="fix-body">Sí. Toda la operación se guarda como un único paso de deshacer, así que un solo Ctrl+Z devuelve el documento a como estaba, siempre que no lo hayas cerrado antes.</div>
+    </details>
+    <details class="fix"><summary>¿Cambia también cuadros de texto y otras formas?</summary>
+      <div class="fix-body">Por defecto solo toca imágenes. Si cambias la constante INCLUIR_FORMAS a True, aplica también el ajuste cuadrado a cuadros de texto y otras formas del texto principal.</div>
+    </details>
+    <details class="fix"><summary>¿Es gratis y hay que instalar algo?</summary>
+      <div class="fix-body">Es gratuita y de código abierto (licencia MIT). No hay que instalar programas: se pega un único módulo VBA en Word. Esta macro no necesita permisos extra sobre el proyecto VBA.</div>
+    </details>
+    <details class="fix"><summary>¿Funciona en Word para Mac o en Word online?</summary>
+      <div class="fix-body">Está pensada para Word de escritorio en Windows. En Mac puede comportarse distinto y Word online no ejecuta macros.</div>
+    </details>
   </div>
 </section>
 
 <!-- ── CTA ───────────────────────────────────────────────────── -->
 <hr class="divider">
-<section class="section" id="faq">
-  <h2>Preguntas frecuentes</h2>
-  <p class="section-sub">Lo que más se pregunta sobre rotar y voltear imágenes en Word con una macro.</p>
-  <div class="trouble" style="margin-top:0">
-    <details class="fix"><summary>¿Cómo rotar una imagen 180° en Word con una macro?</summary>
-      <div class="fix-body">Pega el módulo RotarEInvertirImagenes en el editor de VBA (Alt+F11), ejecútalo con Alt+F8 o con Ctrl+Mayús+Y y pulsa el botón «Rotar 180°» sobre la imagen que aparece seleccionada. También puedes rotar 90° a la izquierda o a la derecha.</div>
-    </details>
-    <details class="fix"><summary>¿Cómo voltear una imagen en Word (flip horizontal o vertical)?</summary>
-      <div class="fix-body">La macro incluye los botones «Flip horizontal» y «Flip vertical». Se pueden combinar con las rotaciones y repetir las veces que quieras sobre la misma imagen antes de pasar a la siguiente.</div>
-    </details>
-    <details class="fix"><summary>¿Puedo corregir todas las imágenes de un documento largo?</summary>
-      <div class="fix-body">Sí. La macro recorre las imágenes del texto principal en el orden en que aparecen, muestra «Imagen X de N» y permite avanzar o retroceder con los botones Siguiente y Anterior. Empieza en la imagen seleccionada o en la primera que haya después del cursor.</div>
-    </details>
-    <details class="fix"><summary>¿Funciona con imágenes en línea y flotantes?</summary>
-      <div class="fix-body">Sí, con ambas. Las imágenes en línea solo se convierten en flotantes si les aplicas una rotación o un volteo; si solo pasas por ellas, quedan intactas.</div>
-    </details>
-    <details class="fix"><summary>¿Es gratis y hay que instalar algo?</summary>
-      <div class="fix-body">Es gratuita y de código abierto (licencia MIT). No hay que instalar programas: se pega un único módulo VBA en Word y se activa el permiso «Confiar en el acceso al modelo de objetos de proyectos de VBA» del Centro de confianza.</div>
-    </details>
-    <details class="fix"><summary>¿Funciona en Word para Mac o en Word online?</summary>
-      <div class="fix-body">Está pensada para Word de escritorio en Windows. En Mac el acceso al proyecto VBA por código puede comportarse distinto, y Word online no ejecuta macros.</div>
-    </details>
-  </div>
-</section>
-
-<hr class="divider">
 <div class="cta-band">
   <h2>Empieza ahora</h2>
-  <p>Descarga el módulo, pégalo en Word y corrige tus imágenes en minutos. Sin registro, sin límites.</p>
+  <p>Descarga el módulo, pégalo en Word y deja todas tus imágenes con ajuste cuadrado en segundos. Sin registro, sin límites.</p>
   <div class="btn-row">
-    <a class="btn btn-primary" id="cta-download" href="RotarEInvertirImagenes.bas" download>⬇ Descargar .bas</a>
+    <a class="btn btn-primary" id="cta-download" href="AjustarImagenesACuadrado.bas" download>⬇ Descargar .bas</a>
     <a href="https://github.com/lhamat123" target="_blank" rel="noopener" class="btn btn-ghost">Ver en GitHub</a>
   </div>
 </div>
-
-<!-- ── OTROS PROYECTOS ───────────────────────────────────────── -->
 </main>
 
+<!-- ── OTROS PROYECTOS ───────────────────────────────────────── -->
 <div class="apps-band">
   <h2>Otros proyectos</h2>
   <p class="section-sub">Más herramientas del mismo autor.</p>
@@ -626,376 +667,101 @@ footer a:hover { color: var(--accent2); }
 
 <!-- Código VBA (texto plano: no hace falta escapar < > &) -->
 <script type="text/plain" id="vba-source">
-Public gAccion As String
-Public gEjecutando As Boolean
-Public gDoc As Document
+' ============================================================
+'  MACRO: pone el ajuste de texto "Cuadrado" a todas las imágenes
+'  del documento (las imágenes en línea se pasan a flotantes).
+'  Un solo Ctrl + Z deshace todo el cambio.
+' ============================================================
+Sub AjustarImagenesACuadrado()
+    Const INCLUIR_FORMAS As Boolean = False      ' True = también cuadros de texto y otras formas
+    Const CONVERTIR_EN_LINEA As Boolean = True   ' False = no toca las imágenes en línea
 
-' ============================================================
-'  MACRO ÚNICA: rota y voltea imágenes una a una
-'  La primera vez que se ejecuta deja asignado Ctrl + Mayús + Y
-' ============================================================
-Sub RotarEInvertirImagenes()
-    Dim f As Object
-    
-    If gEjecutando Then
-        If FormularioAbierto Then Exit Sub   ' de verdad está en marcha
-        gEjecutando = False                  ' quedó bloqueada: se libera
-    End If
-    gEjecutando = True
-    
-    On Error GoTo Fallo
-    AsegurarAtajo
-    If DocumentoListo Then Procesar
-    
-Limpiar:
-    On Error Resume Next
-    Application.StatusBar = False
-    For Each f In VBA.UserForms
-        If f.Name = "frmTmpImg" Then Unload f
-    Next f
-    BorrarFormulario
-    gEjecutando = False
-    Exit Sub
-    
-Fallo:
-    MsgBox "La macro se detuvo por un error:" & vbCrLf & Err.Description, vbExclamation
-    Resume Limpiar
-End Sub
+    Dim doc As Document
+    Dim s As Shape, conv As Shape
+    Dim i As Long, hechas As Long, convertidas As Long, fallos As Long
+    Dim esImagen As Boolean, principal As Boolean
 
-' ============================================================
-'  ATAJO: se asigna solo, una vez
-' ============================================================
-Private Sub AsegurarAtajo()
-    Dim kc As Long, comp As Object, ruta As String, l As Long
-    Dim cmd As String, ctxAnterior As Object
-    
-    On Error GoTo salir
-    kc = BuildKeyCode(wdKeyControl, wdKeyShift, wdKeyY)
-    
-    Set ctxAnterior = CustomizationContext
-    CustomizationContext = ThisDocument
-    
-    ' Si ya está asignado a esta macro, no hace nada
-    cmd = ""
-    On Error Resume Next
-    cmd = FindKey(kc).Command
-    On Error GoTo salir
-    If InStr(1, cmd, "RotarEInvertirImagenes", vbTextCompare) > 0 Then GoTo salir
-    
-    ' Busca el nombre completo de la macro (proyecto.módulo.macro)
-    ruta = "RotarEInvertirImagenes"
-    On Error Resume Next
-    For Each comp In ThisDocument.VBProject.VBComponents
-        l = 0
-        l = comp.CodeModule.ProcStartLine("RotarEInvertirImagenes", 0)
-        If l > 0 Then
-            ruta = ThisDocument.VBProject.Name & "." & comp.Name & ".RotarEInvertirImagenes"
-            Exit For
-        End If
-    Next comp
-    On Error GoTo salir
-    
-    FindKey(kc).Clear
-    KeyBindings.Add KeyCategory:=wdKeyCategoryMacro, Command:=ruta, KeyCode:=kc
-    Application.StatusBar = "Atajo asignado: Ctrl + Mayús + Y"
-    
-salir:
-    On Error Resume Next
-    If Not ctxAnterior Is Nothing Then CustomizationContext = ctxAnterior
-End Sub
-
-' ============================================================
-'  COMPROBACIÓN: documento cargado y estable
-' ============================================================
-Private Function DocumentoListo() As Boolean
-    Dim t As Single, t0 As Single
-    Dim p1 As Long, p2 As Long, s1 As Long, s2 As Long
-    
-    DocumentoListo = False
-    
-    If Documents.Count = 0 Or Windows.Count = 0 Then
+    If Documents.Count = 0 Then
         MsgBox "No hay ningún documento abierto, o está en Vista protegida." & vbCrLf & _
                "Pulsa 'Habilitar edición' y vuelve a intentarlo.", vbExclamation
-        Exit Function
+        Exit Sub
     End If
-    
-    Set gDoc = ActiveDocument
-    
-    If gDoc.ProtectionType <> wdNoProtection Then
+    Set doc = ActiveDocument
+
+    If doc.ProtectionType <> wdNoProtection Then
         MsgBox "El documento está protegido contra edición. Quita la protección e inténtalo de nuevo.", vbExclamation
-        Exit Function
+        Exit Sub
     End If
-    
-    Application.StatusBar = "Esperando a que el documento termine de cargar..."
-    t = Timer
-    
-    Do
-        p1 = gDoc.ComputeStatistics(wdStatisticPages)
-        s1 = gDoc.Shapes.Count + gDoc.InlineShapes.Count
-        
-        t0 = Timer
-        Do While Timer - t0 < 0.4 And Timer >= t0
-            DoEvents
-        Loop
-        
-        p2 = gDoc.ComputeStatistics(wdStatisticPages)
-        s2 = gDoc.Shapes.Count + gDoc.InlineShapes.Count
-        
-        If p1 = p2 And s1 = s2 _
-           And Application.BackgroundSavingStatus = 0 _
-           And Application.BackgroundPrintingStatus = 0 Then
-            Exit Do
-        End If
-        
-        If Timer < t Then t = Timer
-        If Timer - t > 60 Then
-            MsgBox "El documento tarda demasiado en cargarse. Espera un momento e inténtalo otra vez.", vbExclamation
-            Exit Function
-        End If
-    Loop
-    
-    Application.StatusBar = False
-    DocumentoListo = True
-End Function
 
-Private Function DocValido() As Boolean
-    Dim s As String
-    On Error Resume Next
-    s = gDoc.Name
-    DocValido = (Err.Number = 0 And s <> "")
-    Err.Clear
-End Function
-
-Private Function FormularioAbierto() As Boolean
-    Dim f As Object
-    For Each f In VBA.UserForms
-        If f.Name = "frmTmpImg" Then FormularioAbierto = True
-    Next f
-End Function
-
-' ============================================================
-'  PROCESO PRINCIPAL
-' ============================================================
-Private Sub Procesar()
-    Const SOLO_IMAGENES As Boolean = False   ' True = ignora cuadros de texto y otras formas
-    
-    Dim frm As Object
-    Dim items() As Object, pos() As Long
-    Dim oS As Shape, oI As InlineShape, conv As Shape
-    Dim n As Long, k As Long, j As Long, idx As Long, ini As Long
-    Dim tmpO As Object, tmpP As Long
-    Dim selName As String, selInline As Boolean, selPos As Long
-    Dim encontrado As Boolean
-    
-    ' ---------- Recoger imágenes del texto principal ----------
-    n = gDoc.Shapes.Count + gDoc.InlineShapes.Count
-    If n = 0 Then MsgBox "No hay imágenes en el documento.", vbInformation: Exit Sub
-    ReDim items(1 To n): ReDim pos(1 To n)
-    n = 0
-    
-    For Each oS In gDoc.Shapes
-        If oS.Anchor.StoryType = 1 Then   ' wdMainTextStory
-            If Not SOLO_IMAGENES Or oS.Type = msoPicture Or oS.Type = msoLinkedPicture Then
-                n = n + 1
-                Set items(n) = oS
-                pos(n) = oS.Anchor.Start
-            End If
-        End If
-    Next oS
-    For Each oI In gDoc.InlineShapes
-        n = n + 1
-        Set items(n) = oI
-        pos(n) = oI.Range.Start
-    Next oI
-    
-    If n = 0 Then MsgBox "No hay imágenes en el documento.", vbInformation: Exit Sub
-    
-    ' ---------- Ordenar por posición en el documento ----------
-    For k = 1 To n - 1
-        For j = k + 1 To n
-            If pos(j) < pos(k) Then
-                tmpP = pos(k): pos(k) = pos(j): pos(j) = tmpP
-                Set tmpO = items(k): Set items(k) = items(j): Set items(j) = tmpO
-            End If
-        Next j
-    Next k
-    
-    ' ---------- Imagen de inicio: la seleccionada o la siguiente al cursor ----------
-    On Error Resume Next
-    If Selection.Type = 8 Then selName = Selection.ShapeRange(1).Name            ' wdSelectionShape
-    If Selection.Type = 7 Then selInline = True: selPos = Selection.InlineShapes(1).Range.Start  ' wdSelectionInlineShape
-    On Error GoTo 0
-    
-    For k = 1 To n
-        If selName <> "" And TypeName(items(k)) = "Shape" Then
-            If items(k).Name = selName Then ini = k: encontrado = True: Exit For
-        ElseIf selInline And TypeName(items(k)) = "InlineShape" Then
-            If pos(k) = selPos Then ini = k: encontrado = True: Exit For
-        End If
-    Next k
-    If Not encontrado Then
-        ini = n   ' si no hay ninguna después del cursor, empieza en la última
-        For k = 1 To n
-            If pos(k) >= Selection.Start Then ini = k: Exit For
-        Next k
+    If doc.Shapes.Count + doc.InlineShapes.Count = 0 Then
+        MsgBox "No hay imágenes en el documento.", vbInformation
+        Exit Sub
     End If
-    
-    ' ---------- Ventana ----------
-    If Not CrearFormulario Then Exit Sub
-    Set frm = VBA.UserForms.Add("frmTmpImg")
-    frm.Show vbModeless
-    
-    idx = ini
-    Do
-        If Not DocValido Then Exit Do   ' el documento se cerró
-        
-        frm.lblInfo.Caption = "Imagen " & idx & " de " & n
-        frm.btnAnt.Enabled = (idx > 1)
-        frm.btnSig.Caption = IIf(idx = n, "Terminar", "Siguiente >")
-        
+
+    On Error GoTo Fallo
+    Application.UndoRecord.StartCustomRecord "Imágenes: ajuste cuadrado"   ' un solo Ctrl+Z lo deshace todo
+    Application.ScreenUpdating = False
+
+    ' ---------- Imágenes flotantes ----------
+    For Each s In doc.Shapes
+        principal = False
         On Error Resume Next
-        If Not ActiveDocument Is gDoc Then gDoc.Activate
-        items(idx).Select
-        ActiveWindow.ScrollIntoView Selection.Range
-        On Error GoTo 0
-        
-        Esperar
-        
-        Select Case gAccion
-            Case "ROT90D", "ROT90I", "ROT180", "FLIPH", "FLIPV"
-                ' Si es en línea, se convierte a flotante la primera vez que se toca
-                If TypeName(items(idx)) = "InlineShape" Then
-                    Set conv = Nothing
-                    On Error Resume Next
-                    Set conv = items(idx).ConvertToShape
-                    On Error GoTo 0
-                    If Not conv Is Nothing Then Set items(idx) = conv
+        principal = (s.Anchor.StoryType = wdMainTextStory)   ' ignora encabezados, pies y notas
+        Err.Clear
+        On Error GoTo Fallo
+
+        If principal Then
+            esImagen = (s.Type = msoPicture Or s.Type = msoLinkedPicture)
+            If esImagen Or INCLUIR_FORMAS Then
+                On Error Resume Next
+                s.WrapFormat.Type = wdWrapSquare
+                If Err.Number = 0 Then hechas = hechas + 1 Else fallos = fallos + 1
+                Err.Clear
+                On Error GoTo Fallo
+            End If
+        End If
+    Next s
+
+    ' ---------- Imágenes en línea: se pasan a flotantes con ajuste cuadrado ----------
+    If CONVERTIR_EN_LINEA Then
+        For i = doc.InlineShapes.Count To 1 Step -1
+            esImagen = (doc.InlineShapes(i).Type = wdInlineShapePicture Or _
+                        doc.InlineShapes(i).Type = wdInlineShapeLinkedPicture)
+            If esImagen Or INCLUIR_FORMAS Then
+                Set conv = Nothing
+                On Error Resume Next
+                Set conv = doc.InlineShapes(i).ConvertToShape
+                If Not conv Is Nothing Then conv.WrapFormat.Type = wdWrapSquare
+                If Err.Number = 0 And Not conv Is Nothing Then
+                    hechas = hechas + 1: convertidas = convertidas + 1
+                Else
+                    fallos = fallos + 1
                 End If
-                If TypeName(items(idx)) = "Shape" Then
-                    Aplicar items(idx), gAccion
-                    On Error Resume Next
-                    items(idx).Select
-                    On Error GoTo 0
-                End If
-            Case "ANT"
-                If idx > 1 Then idx = idx - 1
-            Case "SIG"
-                If idx = n Then Exit Do
-                idx = idx + 1
-            Case "CANCELAR"
-                Exit Do
-        End Select
-    Loop
-End Sub
+                Err.Clear
+                On Error GoTo Fallo
+            End If
+        Next i
+    End If
 
-Private Sub Aplicar(s As Shape, accion As String)
-    Dim r As Single
+Salir:
     On Error Resume Next
-    Select Case accion
-        Case "ROT90D": r = s.Rotation + 90
-        Case "ROT90I": r = s.Rotation + 270
-        Case "ROT180": r = s.Rotation + 180
-        Case "FLIPH":  s.Flip msoFlipHorizontal: Exit Sub
-        Case "FLIPV":  s.Flip msoFlipVertical: Exit Sub
-    End Select
-    If r >= 360 Then r = r - 360
-    s.Rotation = r
-    On Error GoTo 0
-End Sub
+    Application.ScreenUpdating = True
+    Application.UndoRecord.EndCustomRecord
+    MsgBox "Imágenes con ajuste cuadrado: " & hechas & vbCrLf & _
+           "  (de ellas, " & convertidas & " estaban en línea y ahora son flotantes)" & _
+           IIf(fallos > 0, vbCrLf & "No se pudieron cambiar: " & fallos, ""), vbInformation
+    Exit Sub
 
-Private Sub Esperar()
-    gAccion = ""
-    Do While gAccion = ""
-        DoEvents
-        ' Si la ventana desapareció o se cerró el documento, salir sin colgarse
-        If Not FormularioAbierto Or Not DocValido Then gAccion = "CANCELAR"
-    Loop
+Fallo:
+    MsgBox "La macro se detuvo por un error:" & vbCrLf & Err.Description, vbExclamation
+    Resume Salir
 End Sub
-
-Private Sub BorrarFormulario()
-    Dim vbp As Object
-    On Error Resume Next
-    Set vbp = Application.VBE.ActiveVBProject
-    vbp.VBComponents.Remove vbp.VBComponents("frmTmpImg")
-    On Error GoTo 0
-End Sub
-
-Private Function CrearFormulario() As Boolean
-    Dim vbp As Object, comp As Object, d As Object, c As Object
-    Dim cod As String
-    
-    On Error GoTo errAcceso
-    Set vbp = Application.VBE.ActiveVBProject
-    BorrarFormulario
-    
-    Set comp = vbp.VBComponents.Add(3)   ' 3 = UserForm
-    comp.Name = "frmTmpImg"
-    comp.Properties("Caption") = "Imágenes"
-    comp.Properties("Width") = 190
-    comp.Properties("Height") = 190
-    Set d = comp.Designer
-    
-    Set c = d.Controls.Add("Forms.Label.1", "lblInfo")
-    c.Left = 12: c.Top = 8: c.Width = 160: c.Height = 16
-    c.Font.Bold = True
-    
-    Set c = d.Controls.Add("Forms.CommandButton.1", "btnAnt")
-    c.Caption = "< Anterior"
-    c.Left = 12: c.Top = 30: c.Width = 76: c.Height = 24
-    
-    Set c = d.Controls.Add("Forms.CommandButton.1", "btnSig")
-    c.Caption = "Siguiente >"
-    c.Left = 96: c.Top = 30: c.Width = 76: c.Height = 24
-    
-    Set c = d.Controls.Add("Forms.CommandButton.1", "btnRotI")
-    c.Caption = "Rotar 90° izq"
-    c.Left = 12: c.Top = 64: c.Width = 76: c.Height = 24
-    
-    Set c = d.Controls.Add("Forms.CommandButton.1", "btnRotD")
-    c.Caption = "Rotar 90° der"
-    c.Left = 96: c.Top = 64: c.Width = 76: c.Height = 24
-    
-    Set c = d.Controls.Add("Forms.CommandButton.1", "btnRot180")
-    c.Caption = "Rotar 180°"
-    c.Left = 12: c.Top = 94: c.Width = 160: c.Height = 24
-    
-    Set c = d.Controls.Add("Forms.CommandButton.1", "btnFlipH")
-    c.Caption = "Flip horizontal"
-    c.Left = 12: c.Top = 124: c.Width = 76: c.Height = 24
-    
-    Set c = d.Controls.Add("Forms.CommandButton.1", "btnFlipV")
-    c.Caption = "Flip vertical"
-    c.Left = 96: c.Top = 124: c.Width = 76: c.Height = 24
-    
-    cod = "Private Sub UserForm_Initialize()" & vbCrLf & _
-          "  Me.StartUpPosition = 0: Me.Left = 20: Me.Top = 120" & vbCrLf & _
-          "End Sub" & vbCrLf & _
-          "Private Sub btnAnt_Click()" & vbCrLf & "  gAccion = ""ANT""" & vbCrLf & "End Sub" & vbCrLf & _
-          "Private Sub btnSig_Click()" & vbCrLf & "  gAccion = ""SIG""" & vbCrLf & "End Sub" & vbCrLf & _
-          "Private Sub btnRotI_Click()" & vbCrLf & "  gAccion = ""ROT90I""" & vbCrLf & "End Sub" & vbCrLf & _
-          "Private Sub btnRotD_Click()" & vbCrLf & "  gAccion = ""ROT90D""" & vbCrLf & "End Sub" & vbCrLf & _
-          "Private Sub btnRot180_Click()" & vbCrLf & "  gAccion = ""ROT180""" & vbCrLf & "End Sub" & vbCrLf & _
-          "Private Sub btnFlipH_Click()" & vbCrLf & "  gAccion = ""FLIPH""" & vbCrLf & "End Sub" & vbCrLf & _
-          "Private Sub btnFlipV_Click()" & vbCrLf & "  gAccion = ""FLIPV""" & vbCrLf & "End Sub" & vbCrLf & _
-          "Private Sub UserForm_QueryClose(Cancel As Integer, CloseMode As Integer)" & vbCrLf & _
-          "  gAccion = ""CANCELAR""" & vbCrLf & "End Sub"
-    comp.CodeModule.AddFromString cod
-    
-    CrearFormulario = True
-    Exit Function
-    
-errAcceso:
-    MsgBox "No se pudo crear la ventana." & vbCrLf & vbCrLf & _
-           "Activa: Archivo > Opciones > Centro de confianza > Configuración del Centro de confianza > " & _
-           "Configuración de macros > 'Confiar en el acceso al modelo de objetos de proyectos de VBA'.", _
-           vbExclamation
-    CrearFormulario = False
-End Function
 </script>
 
 <script>
 /* ── Código VBA: mostrar, copiar y descargar ─────────────────── */
 (function () {
+  var FILE = 'AjustarImagenesACuadrado.bas';
   var source = document.getElementById('vba-source').textContent.replace(/^\r?\n/, '').replace(/\s+$/, '') + '\n';
   document.getElementById('code').textContent = source;
   var status = document.getElementById('status');
@@ -1019,36 +785,34 @@ End Function
     } else { fallbackCopy(); }
   });
 
+  function save(blob) {
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = FILE;
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    say('Descargando…');
+  }
+
   // El editor de VBA espera ANSI (Windows-1252): se escribe un byte por carácter
   function download() {
-    var text = source.replace(/\n/g, '\r\n');
+    var text = 'Attribute VB_Name = "AjustarImagenesACuadrado"\n' + source;
+    text = text.replace(/\n/g, '\r\n');
     var bytes = new Uint8Array(text.length);
     for (var i = 0; i < text.length; i++) {
       var c = text.charCodeAt(i);
       bytes[i] = c < 256 ? c : 63;
     }
-    var blob = new Blob([bytes], { type: 'text/plain' });
-    var a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = 'RotarEInvertirImagenes.bas';
-    document.body.appendChild(a); a.click(); document.body.removeChild(a);
-    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
-    say('Descargando…');
+    save(new Blob([bytes], { type: 'text/plain' }));
   }
-  // Descarga el archivo real del repositorio (RotarEInvertirImagenes.bas).
-  // Si no está disponible (p. ej. al abrir la página como archivo local), genera uno equivalente.
+
+  // Descarga el archivo real del repositorio; si no está disponible
+  // (p. ej. al abrir la página como archivo local), genera uno equivalente.
   function getFile(ev) {
     ev.preventDefault();
-    fetch('RotarEInvertirImagenes.bas', { cache: 'no-store' })
+    fetch(FILE, { cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error('no disponible'); return r.blob(); })
-      .then(function (b) {
-        var a = document.createElement('a');
-        a.href = URL.createObjectURL(b);
-        a.download = 'RotarEInvertirImagenes.bas';
-        document.body.appendChild(a); a.click(); document.body.removeChild(a);
-        setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
-        say('Descargando…');
-      })
+      .then(save)
       .catch(download);
   }
   ['btn-download', 'hero-download', 'cta-download'].forEach(function (id) {
