@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://lhamat123.github.io/convimgcuadradaword/sitemap.xml
